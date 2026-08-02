@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Mural | CESURAS</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/mural.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav id="navbar">
+
+        <a href="index.html" id="nav_logo">
+            <i class="fa-solid fa-book-bookmark"></i>
+            cesuras
+        </a>
+
+        <ul id="nav_list">
+
+            <li class="nav-item">
+                <a href="index.html">Início</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="sobre.html">Sobre</a>
+            </li>
+
+            <li class="nav-item active">
+                <a href="mural.html">Mural</a>
+            </li>
+
+        </ul>
+
+        <a href="#formulario" class="btn-default header-button">
+            Escreva aqui
+        </a>
+
+        <button id="mobile_btn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </nav>
+
+    <div id="mobile_menu">
+
+        <ul id="mobile_nav_list">
+
+            <li class="nav-item">
+                <a href="index.html">Início</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="sobre.html">Sobre</a>
+            </li>
+
+            <li class="nav-item active">
+                <a href="mural.html">Mural</a>
+            </li>
+
+        </ul>
+
+        <a href="#formulario" class="btn-default">
+            Escreva aqui
+        </a>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <!-- CABEÇALHO DO MURAL -->
+
+    <section class="mural">
+
+        <div class="mural-header">
+
+            <span class="section-subtitle">
+                Mural
+            </span>
+
+            <h1>
+                Palavras de quem
+                <span>escreve.</span>
+            </h1>
+
+            <p>
+                Um espaço para compartilhar pensamentos,
+                poemas, frases e pequenos textos.
+            </p>
+
+        </div>
+
+
+        <!-- TEXTOS PUBLICADOS -->
+
+        <div class="mural-grid" id="mural_posts">
+
+            <!-- Os textos aparecerão aqui pelo JavaScript -->
+
+        </div>
+
+    </section>
+
+
+    <!-- FORMULÁRIO -->
+
+    <section class="write-section" id="formulario">
+
+        <div class="write-container">
+
+            <div class="write-header">
+
+                <span class="section-subtitle">
+                    Compartilhe suas palavras
+                </span>
+
+                <h2>
+                    Deixe seu texto no
+                    <span>Mural.</span>
+                </h2>
+
+                <p>
+                    Escreva um poema, pensamento, frase ou
+                    pequeno texto para compartilhar.
+                </p>
+
+            </div>
+
+
+            <form id="post_form">
+
+                <div class="form-group">
+
+                    <label for="author">
+                        Seu nome
+                    </label>
+
+                    <input
+                        type="text"
+                        id="author"
+                        name="author"
+                        placeholder="Como você quer ser identificado?"
+                        maxlength="40"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="title">
+                        Título
+                    </label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        name="title"
+                        placeholder="Dê um título ao seu texto"
+                        maxlength="80"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="type">
+                        Tipo de texto
+                    </label>
+
+                    <select id="type" name="type">
+
+                        <option value="Poema">
+                            Poema
+                        </option>
+
+                        <option value="Pensamento">
+                            Pensamento
+                        </option>
+
+                        <option value="Frase">
+                            Frase
+                        </option>
+
+                        <option value="Texto">
+                            Texto
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="content">
+                        Seu texto
+                    </label>
+
+                    <textarea
+                        id="content"
+                        name="content"
+                        rows="8"
+                        maxlength="1000"
+                        placeholder="Escreva aqui..."
+                        required></textarea>
+
+                    <small>
+                        Máximo de 1000 caracteres.
+                    </small>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn-default publish-button">
+
+                    <i class="fa-solid fa-feather"></i>
+
+                    Publicar no Mural
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="scripts/scripts.js"></script>
+<script src="scripts/mural.js"></script>
+
+</body>
+
+</html>

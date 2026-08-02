@@ -1,0 +1,227 @@
+#home {
+    display: flex;
+
+    min-height: calc(100vh - 100px);
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* TEXTO */
+
+#cta {
+    width: 40%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 28px;
+
+    margin-top: 5%;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+#cta .title {
+    font-family: "Mea Culpa", cursive;
+
+    font-size: 4.5rem;
+
+    line-height: 1.1;
+
+    color: #1d1d1d;
+}
+
+
+#cta .title span {
+    color: #e9a209;
+
+    display: block;
+}
+
+
+#cta .description {
+    font-size: 1.05rem;
+
+    line-height: 1.8;
+
+    max-width: 550px;
+}
+
+
+#cta_buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 24px;
+
+    flex-wrap: wrap;
+}
+
+
+/* ÁREA DA ESTANTE */
+
+#banner {
+    width: 60%;
+
+    height: 600px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+}
+
+
+/* FORMA */
+
+.shape {
+    position: absolute;
+
+    width: 520px;
+    height: 520px;
+
+    background: #e8d5a8;
+
+    border-radius: 45% 55% 60% 40%;
+
+    transform: rotate(-12deg);
+
+    z-index: 0;
+
+    opacity: .85;
+}
+
+
+/* ESTANTE */
+
+#banner img {
+    position: relative;
+
+    width: 520px;
+
+    max-width: 90%;
+
+    z-index: 1;
+
+    object-fit: contain;
+}
+
+
+/* TABLET */
+
+@media screen and (max-width: 1170px) {
+
+    #home {
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+    }
+
+
+    #cta {
+        width: 100%;
+
+        align-items: center;
+
+        margin-top: 30px;
+    }
+
+
+    #cta .title {
+        font-size: 3.8rem;
+    }
+
+
+    #cta .description {
+        max-width: 650px;
+    }
+
+
+    #cta_buttons {
+        justify-content: center;
+    }
+
+
+    #banner {
+        width: 100%;
+
+        height: 500px;
+    }
+
+
+    #banner img {
+        width: 470px;
+    }
+
+
+    .shape {
+        width: 450px;
+        height: 450px;
+    }
+}
+
+
+/* CELULAR */
+
+@media screen and (max-width: 600px) {
+
+    #home {
+        min-height: auto;
+
+        padding-top: 20px;
+    }
+
+
+    #cta {
+        gap: 20px;
+    }
+
+
+    #cta .title {
+        font-size: 2.8rem;
+    }
+
+
+    #cta .description {
+        font-size: .95rem;
+
+        line-height: 1.7;
+    }
+
+
+    #cta_buttons {
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+
+    #banner {
+        height: 390px;
+    }
+
+
+    #banner img {
+        width: 340px;
+
+        max-width: 90%;
+    }
+
+
+    .shape {
+        width: 340px;
+        height: 340px;
+    }
+}
